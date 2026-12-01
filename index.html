@@ -82,6 +82,112 @@
         src="https://code.jquery.com/jquery-3.6.1.min.js">
     </script>
     <script src="js/arriba.js"></script>
+	
+	<!-- ========================================
+	     DATOS ESTRUCTURADOS - SCHEMA.ORG
+	========================================= -->
+	
+	<script type="application/ld+json">
+		{
+		    "@context": "https://schema.org",
+		    "@graph": [
+		        {
+		            "@type": "Organization",
+		            "@id": "https://hardjsoft.netlify.app/#empresa",
+		            "name": "HardjSoft",
+		            "url": "https://hardjsoft.netlify.app/",
+		            "logo": "https://hardjsoft.netlify.app/img/final.png",
+		            "image": "https://hardjsoft.netlify.app/img/seo-hardjsoft.jpg",
+		
+		            "description": "Servicios de reparación, mantenimiento y actualización de computadoras y notebooks, armado de PC gamer y comercialización de hardware informático.",
+		
+		            "email": "hardjsoft@hotmail.com",
+		            "telephone": "+54 11 2255-0060",
+		
+		            "contactPoint": {
+		                "@type": "ContactPoint",
+		                "telephone": "+54 11 2255-0060",
+		                "email": "hardjsoft@hotmail.com",
+		                "contactType": "customer service",
+		                "availableLanguage": "Spanish"
+		            },
+		
+		            "hasOfferCatalog": {
+		                "@type": "OfferCatalog",
+		                "name": "Servicios informáticos HardjSoft",
+		                "itemListElement": [
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Servicio técnico de PC"
+		                        }
+		                    },
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Servicio técnico de notebooks"
+		                        }
+		                    },
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Armado de PC gamer a medida"
+		                        }
+		                    },
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Actualización de hardware"
+		                        }
+		                    },
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Instalación de sistemas operativos"
+		                        }
+		                    },
+		                    {
+		                        "@type": "Offer",
+		                        "itemOffered": {
+		                            "@type": "Service",
+		                            "name": "Mantenimiento de computadoras"
+		                        }
+		                    }
+		                ]
+		            }
+		        },
+		        {
+		            "@type": "WebSite",
+		            "@id": "https://hardjsoft.netlify.app/#website",
+		            "name": "HardjSoft",
+		            "url": "https://hardjsoft.netlify.app/",
+		            "inLanguage": "es-AR",
+		            "publisher": {
+		                "@id": "https://hardjsoft.netlify.app/#empresa"
+		            }
+		        },
+		        {
+		            "@type": "WebPage",
+		            "@id": "https://hardjsoft.netlify.app/#webpage",
+		            "url": "https://hardjsoft.netlify.app/",
+		            "name": "HardjSoft - Servicio técnico informático",
+		            "isPartOf": {
+		                "@id": "https://hardjsoft.netlify.app/#website"
+		            },
+		            "about": {
+		                "@id": "https://hardjsoft.netlify.app/#empresa"
+		            },
+		            "inLanguage": "es-AR"
+		        }
+		    ]
+		}
+</script>
+
 </head>
 <body>
 	<nav class="navbar navbar-expand-lg" id="mainNav">
