@@ -178,18 +178,7 @@ h1{
 }
 #compras button{
 	background: #000000;
-	box-shadow: 1px 0px #202020,
-							0px 1px white,
-							2px 1px white,
-							1px 2px white,
-							3px 2px white,
-							2px 3px white,
-							4px 3px white,
-							3px 4px white,
-							5px 4px white,
-							4px 5px white,
-							6px 5px white,
-							5px 6px white;
+	box-shadow: 0px 3px 5px 0px rgba(0, 116, 184, 1);
 }
 #compras button:hover,
 #compras button:focus {
@@ -198,14 +187,7 @@ h1{
 
 /* Efecto cuando dan click en el botón sección ayuda, botón formulario de contacto y botón de cerrar en el footer de los modales */
 #compras button:active {
-	box-shadow: 1px 0px #202020,
-	 						0px 1px #202020,
-	 						2px 1px #202020,
-	 						1px 2px #202020,
-	 						3px 2px #202020,
-	 						2px 3px #202020,
-	 						4px 3px #202020,
-	 						3px 4px #202020;
+	box-shadow: 0px 3px 5px 0px rgba(0, 116, 184, 1);
 	transform: translate(2px);
 }
 
@@ -422,18 +404,7 @@ textarea {
 	background-color: #000000;
 	border-radius: 2px;
 	border-style: none;
-	box-shadow: 1px 0px #202020,
-							0px 1px #202020,
-							2px 1px #202020,
-							1px 2px #202020,
-							3px 2px #202020,
-							2px 3px #202020,
-							4px 3px #202020,
-							3px 4px #202020,
-							5px 4px #202020,
-							4px 5px #202020,
-							6px 5px #202020,
-							5px 6px #202020;
+	box-shadow: 0px 3px 5px 0px rgba(0, 116, 184, 1);
 	color: #ffffff;
 	cursor: pointer;
 	display: block;	
@@ -451,14 +422,7 @@ textarea {
 
 /* Efecto cuando dan click en el botón sección ayuda, botón formulario de contacto y botón de cerrar en el footer de los modales */
 .btn-form-contact:active {
-	box-shadow: 1px 0px #202020,
-	 						0px 1px #202020,
-	 						2px 1px #202020,
-	 						1px 2px #202020,
-	 						3px 2px #202020,
-	 						2px 3px #202020,
-	 						4px 3px #202020,
-	 						3px 4px #202020;
+	box-shadow: 0px 3px 5px 0px rgba(0, 116, 184, 1);
 	transform: translate(2px);
 }
 
@@ -600,8 +564,7 @@ footer p{
 	}
 	.boton{
 		border-radius: 15px;
-		box-shadow: 6px 6px 18px rgba(255, 255, 255, 0.7),
-					-6px -6px 18px rgba(0, 0, 0, 0.7);
+		box-shadow: 0px 3px 5px 0px rgba(0, 116, 184, 1);
 	}
 	.pie ul li{
 		margin: 0 5px;
